@@ -1,0 +1,702 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - menubar [ref=e9]:
+      - textbox [ref=e10]
+      - table [ref=e11]:
+        - rowgroup [ref=e12]:
+          - row "CRM/SFA Docs Wiki eCommerce" [ref=e13]:
+            - menuitem "CRM/SFA" [ref=e14]
+            - menuitem "Docs Wiki" [ref=e15]:
+              - link "Docs Wiki" [ref=e16] [cursor=pointer]:
+                - /url: http://www.opentaps.org/docs/?externalLoginKey=EL227841143038
+            - menuitem "eCommerce" [ref=e17]:
+              - link "eCommerce" [ref=e18] [cursor=pointer]:
+                - /url: /ecommerce/control/main?externalLoginKey=EL227841143038
+    - link "opentaps CRM" [ref=e20] [cursor=pointer]:
+      - /url: /opentaps/
+      - img "opentaps CRM" [ref=e21]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - text: democsr2 |
+      - link "Profile" [ref=e24] [cursor=pointer]:
+        - /url: /crmsfa/control/myProfile
+      - text: "|"
+      - link "Shortcuts" [ref=e25] [cursor=pointer]:
+        - /url: javascript:showKeyboardShortcutsHelp();
+      - text: "|"
+      - link "Logout" [ref=e26] [cursor=pointer]:
+        - /url: /crmsfa/control/logout
+    - generic [ref=e27]:
+      - table [ref=e36]:
+        - rowgroup [ref=e37]:
+          - row "Search" [ref=e38]:
+            - cell [ref=e39]:
+              - textbox [ref=e43]
+            - cell "Search" [ref=e44]:
+              - table [ref=e48] [cursor=pointer]:
+                - rowgroup [ref=e49]:
+                  - row "Search" [ref=e50]:
+                    - cell [ref=e51]
+                    - cell "Search" [ref=e53]:
+                      - emphasis [ref=e54]:
+                        - button "Search" [ref=e55]
+                    - cell [ref=e56]
+      - link "Live help for this page on opentaps Wiki" [ref=e58] [cursor=pointer]:
+        - /url: http://www.opentaps.org/docs/index.php?title=Find_Leads_Screen&oldid=0
+        - img "Live help for this page on opentaps Wiki" [ref=e59]
+      - link "Get help from an opentaps Partner" [ref=e60] [cursor=pointer]:
+        - /url: http://www.opentaps.org/contact
+        - img "Get help from an opentaps Partner" [ref=e61]
+  - list:
+    - listitem [ref=e63]:
+      - link "My Home" [ref=e69] [cursor=pointer]:
+        - /url: /crmsfa/control/myHomeMain
+    - listitem [ref=e70]:
+      - link "Leads" [ref=e76] [cursor=pointer]:
+        - /url: /crmsfa/control/leadsMain
+    - listitem [ref=e77]:
+      - link "Contacts" [ref=e83] [cursor=pointer]:
+        - /url: /crmsfa/control/contactsMain
+    - listitem [ref=e84]:
+      - link "Accounts" [ref=e90] [cursor=pointer]:
+        - /url: /crmsfa/control/accountsMain
+    - listitem [ref=e91]:
+      - link "Cases" [ref=e97] [cursor=pointer]:
+        - /url: /crmsfa/control/casesMain
+    - listitem [ref=e98]:
+      - link "Activities" [ref=e104] [cursor=pointer]:
+        - /url: /crmsfa/control/activitiesMain
+    - listitem [ref=e105]:
+      - link "Orders" [ref=e111] [cursor=pointer]:
+        - /url: /crmsfa/control/ordersMain
+    - listitem [ref=e112]:
+      - link "opentaps" [ref=e118] [cursor=pointer]:
+        - /url: /opentaps?externalLoginKey=EL971250967528
+  - table [ref=e121]:
+    - rowgroup [ref=e122]:
+      - 'row "Last Viewed: John Doe (Test Company) Sankar Govindharaj (TestL… John Doe (TestCorp) Aravind Raman (Lloyds Tec… Celia R (e-markets) Aravind Raman (Lloyds Tec… Sasmita Sahoo (Testleaf)" [ref=e123]':
+        - 'cell "Last Viewed: John Doe (Test Company) Sankar Govindharaj (TestL… John Doe (TestCorp) Aravind Raman (Lloyds Tec… Celia R (e-markets) Aravind Raman (Lloyds Tec… Sasmita Sahoo (Testleaf)" [ref=e124]':
+          - list [ref=e125]:
+            - listitem [ref=e126]:
+              - generic [ref=e127]: "Last Viewed:"
+            - listitem [ref=e128]:
+              - link "John Doe (Test Company)" [ref=e129] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11518
+            - listitem [ref=e130]:
+              - link "Sankar Govindharaj (TestL…" [ref=e131] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11486
+            - listitem [ref=e132]:
+              - link "John Doe (TestCorp)" [ref=e133] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11478
+            - listitem [ref=e134]:
+              - link "Aravind Raman (Lloyds Tec…" [ref=e135] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=10908
+            - listitem [ref=e136]:
+              - link "Celia R (e-markets)" [ref=e137] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=10100
+            - listitem [ref=e138]:
+              - link "Aravind Raman (Lloyds Tec…" [ref=e139] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=10908
+            - listitem [ref=e140]:
+              - link "Sasmita Sahoo (Testleaf)" [ref=e141] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11200
+  - generic [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e150]: Shortcuts
+        - list [ref=e152]:
+          - listitem [ref=e153]:
+            - link "My Leads" [ref=e154] [cursor=pointer]:
+              - /url: /crmsfa/control/myLeads
+          - listitem [ref=e155]:
+            - link "Create Lead" [ref=e156] [cursor=pointer]:
+              - /url: /crmsfa/control/createLeadForm
+          - listitem [ref=e157]:
+            - link "Find Leads" [ref=e158] [cursor=pointer]:
+              - /url: /crmsfa/control/findLeads
+          - listitem [ref=e159]:
+            - link "Request Catalog" [ref=e160] [cursor=pointer]:
+              - /url: /crmsfa/control/createCatalogRequestForm
+      - generic [ref=e167] [cursor=pointer]: Create Account
+      - generic [ref=e175] [cursor=pointer]: Create Contact
+      - generic [ref=e183] [cursor=pointer]: Create Case
+      - generic [ref=e191] [cursor=pointer]: Create Lead
+    - generic [ref=e193]:
+      - generic [ref=e199]: Find Leads
+      - generic [ref=e209]:
+        - generic [ref=e210]:
+          - generic [ref=e214]: Find by
+          - generic [ref=e222]:
+            - generic [ref=e225]:
+              - list [ref=e228]:
+                - listitem [ref=e229]:
+                  - link "Name and ID" [ref=e230] [cursor=pointer]:
+                    - /url: "#"
+                    - emphasis [ref=e231]:
+                      - generic [ref=e233]: Name and ID
+                - listitem [ref=e234]:
+                  - link "Phone" [ref=e235] [cursor=pointer]:
+                    - /url: "#"
+                    - emphasis [ref=e236]:
+                      - generic [ref=e238]: Phone
+                - listitem [ref=e239]:
+                  - link "Email" [ref=e240] [cursor=pointer]:
+                    - /url: "#"
+                    - emphasis [ref=e241]:
+                      - generic [ref=e243]: Email
+                - listitem [ref=e244]:
+                  - link "Advanced" [ref=e245] [cursor=pointer]:
+                    - /url: "#"
+                    - emphasis [ref=e246]:
+                      - generic [ref=e248]: Advanced
+                - listitem
+              - generic [ref=e253]:
+                - generic [ref=e254]:
+                  - generic [ref=e255]: "Lead ID:"
+                  - textbox "Lead ID:" [ref=e257]
+                - generic [ref=e258]:
+                  - generic [ref=e259]: "First name:"
+                  - textbox "First name:" [ref=e261]
+                - generic [ref=e262]:
+                  - generic [ref=e263]: "Last name:"
+                  - textbox "Last name:" [ref=e265]
+                - generic [ref=e266]:
+                  - generic [ref=e267]: "Company Name:"
+                  - textbox "Company Name:" [ref=e269]
+            - table [ref=e273]:
+              - rowgroup [ref=e274]:
+                - row "Find Leads" [ref=e275]:
+                  - cell "Find Leads" [ref=e276]:
+                    - table [ref=e277] [cursor=pointer]:
+                      - rowgroup [ref=e278]:
+                        - row "Find Leads" [ref=e279]:
+                          - cell [ref=e280]
+                          - cell "Find Leads" [ref=e282]:
+                            - emphasis [ref=e283]:
+                              - button "Find Leads" [ref=e284]
+                          - cell [ref=e285]
+        - generic [ref=e296]:
+          - generic [ref=e300]: Lead List
+          - generic [ref=e305]:
+            - generic [ref=e308]:
+              - table [ref=e312]:
+                - rowgroup [ref=e313]:
+                  - row "Lead ID First name Last name Company Name City State/Province Phone Number E-Mail Address" [ref=e314]:
+                    - cell "Lead ID" [ref=e315]:
+                      - generic [ref=e316]:
+                        - text: Lead ID
+                        - img [ref=e317]
+                    - cell "First name" [ref=e318]:
+                      - generic [ref=e319]: First name
+                    - cell "Last name" [ref=e320]:
+                      - generic [ref=e321]: Last name
+                    - cell "Company Name" [ref=e322]:
+                      - generic [ref=e323]: Company Name
+                    - cell "City" [ref=e324]:
+                      - generic [ref=e325]: City
+                    - cell "State/Province" [ref=e326]:
+                      - generic [ref=e327]: State/Province
+                    - cell "Phone Number" [ref=e328]:
+                      - generic [ref=e329]: Phone Number
+                    - cell "E-Mail Address" [ref=e330]:
+                      - generic [ref=e331]: E-Mail Address
+              - generic [ref=e332]:
+                - generic [ref=e333]:
+                  - table [ref=e335]:
+                    - rowgroup [ref=e336]:
+                      - row "10057 Lizzie Dibbert functionalities" [ref=e337]:
+                        - cell "10057" [ref=e338]:
+                          - link "10057" [ref=e340] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10057
+                        - cell "Lizzie" [ref=e341]:
+                          - link "Lizzie" [ref=e343] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10057
+                        - cell "Dibbert" [ref=e344]:
+                          - link "Dibbert" [ref=e346] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10057
+                        - cell "functionalities" [ref=e347]:
+                          - link "functionalities" [ref=e349] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10057
+                        - cell [ref=e350]
+                        - cell [ref=e352]
+                        - cell [ref=e354]
+                        - cell [ref=e356]
+                      - row:
+                        - cell
+                  - table [ref=e359]:
+                    - rowgroup [ref=e360]:
+                      - row "10058 Osvaldo Hettinger niches" [ref=e361]:
+                        - cell "10058" [ref=e362]:
+                          - link "10058" [ref=e364] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10058
+                        - cell "Osvaldo" [ref=e365]:
+                          - link "Osvaldo" [ref=e367] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10058
+                        - cell "Hettinger" [ref=e368]:
+                          - link "Hettinger" [ref=e370] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10058
+                        - cell "niches" [ref=e371]:
+                          - link "niches" [ref=e373] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10058
+                        - cell [ref=e374]
+                        - cell [ref=e376]
+                        - cell [ref=e378]
+                        - cell [ref=e380]
+                      - row:
+                        - cell
+                  - table [ref=e383]:
+                    - rowgroup [ref=e384]:
+                      - row "10064 Earlene Botsford interfaces" [ref=e385]:
+                        - cell "10064" [ref=e386]:
+                          - link "10064" [ref=e388] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10064
+                        - cell "Earlene" [ref=e389]:
+                          - link "Earlene" [ref=e391] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10064
+                        - cell "Botsford" [ref=e392]:
+                          - link "Botsford" [ref=e394] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10064
+                        - cell "interfaces" [ref=e395]:
+                          - link "interfaces" [ref=e397] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10064
+                        - cell [ref=e398]
+                        - cell [ref=e400]
+                        - cell [ref=e402]
+                        - cell [ref=e404]
+                      - row:
+                        - cell
+                  - table [ref=e407]:
+                    - rowgroup [ref=e408]:
+                      - row "10065 Zula Rohan-Kilback solutions" [ref=e409]:
+                        - cell "10065" [ref=e410]:
+                          - link "10065" [ref=e412] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10065
+                        - cell "Zula" [ref=e413]:
+                          - link "Zula" [ref=e415] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10065
+                        - cell "Rohan-Kilback" [ref=e416]:
+                          - link "Rohan-Kilback" [ref=e418] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10065
+                        - cell "solutions" [ref=e419]:
+                          - link "solutions" [ref=e421] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10065
+                        - cell [ref=e422]
+                        - cell [ref=e424]
+                        - cell [ref=e426]
+                        - cell [ref=e428]
+                      - row:
+                        - cell
+                  - table [ref=e431]:
+                    - rowgroup [ref=e432]:
+                      - row "10066 Sherman Wuckert synergies" [ref=e433]:
+                        - cell "10066" [ref=e434]:
+                          - link "10066" [ref=e436] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10066
+                        - cell "Sherman" [ref=e437]:
+                          - link "Sherman" [ref=e439] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10066
+                        - cell "Wuckert" [ref=e440]:
+                          - link "Wuckert" [ref=e442] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10066
+                        - cell "synergies" [ref=e443]:
+                          - link "synergies" [ref=e445] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10066
+                        - cell [ref=e446]
+                        - cell [ref=e448]
+                        - cell [ref=e450]
+                        - cell [ref=e452]
+                      - row:
+                        - cell
+                  - table [ref=e455]:
+                    - rowgroup [ref=e456]:
+                      - row "10067 Brooklyn Cormier platforms" [ref=e457]:
+                        - cell "10067" [ref=e458]:
+                          - link "10067" [ref=e460] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10067
+                        - cell "Brooklyn" [ref=e461]:
+                          - link "Brooklyn" [ref=e463] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10067
+                        - cell "Cormier" [ref=e464]:
+                          - link "Cormier" [ref=e466] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10067
+                        - cell "platforms" [ref=e467]:
+                          - link "platforms" [ref=e469] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10067
+                        - cell [ref=e470]
+                        - cell [ref=e472]
+                        - cell [ref=e474]
+                        - cell [ref=e476]
+                      - row:
+                        - cell
+                  - table [ref=e479]:
+                    - rowgroup [ref=e480]:
+                      - row "10070 Aswathy S Infosys" [ref=e481]:
+                        - cell "10070" [ref=e482]:
+                          - link "10070" [ref=e484] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10070
+                        - cell "Aswathy" [ref=e485]:
+                          - link "Aswathy" [ref=e487] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10070
+                        - cell "S" [ref=e488]:
+                          - link "S" [ref=e490] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10070
+                        - cell "Infosys" [ref=e491]:
+                          - link "Infosys" [ref=e493] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10070
+                        - cell [ref=e494]
+                        - cell [ref=e496]
+                        - cell [ref=e498]
+                        - cell [ref=e500]
+                      - row:
+                        - cell
+                  - table [ref=e503]:
+                    - rowgroup [ref=e504]:
+                      - row "10071 Nadasha M TCS" [ref=e505]:
+                        - cell "10071" [ref=e506]:
+                          - link "10071" [ref=e508] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10071
+                        - cell "Nadasha" [ref=e509]:
+                          - link "Nadasha" [ref=e511] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10071
+                        - cell "M" [ref=e512]:
+                          - link "M" [ref=e514] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10071
+                        - cell "TCS" [ref=e515]:
+                          - link "TCS" [ref=e517] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10071
+                        - cell [ref=e518]
+                        - cell [ref=e520]
+                        - cell [ref=e522]
+                        - cell [ref=e524]
+                      - row:
+                        - cell
+                  - table [ref=e527]:
+                    - rowgroup [ref=e528]:
+                      - row "10072 Liya N CTS" [ref=e529]:
+                        - cell "10072" [ref=e530]:
+                          - link "10072" [ref=e532] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10072
+                        - cell "Liya" [ref=e533]:
+                          - link "Liya" [ref=e535] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10072
+                        - cell "N" [ref=e536]:
+                          - link "N" [ref=e538] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10072
+                        - cell "CTS" [ref=e539]:
+                          - link "CTS" [ref=e541] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10072
+                        - cell [ref=e542]
+                        - cell [ref=e544]
+                        - cell [ref=e546]
+                        - cell [ref=e548]
+                      - row:
+                        - cell
+                  - table [ref=e551]:
+                    - rowgroup [ref=e552]:
+                      - row "10073 Aswathy S Infosys" [ref=e553]:
+                        - cell "10073" [ref=e554]:
+                          - link "10073" [ref=e556] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10073
+                        - cell "Aswathy" [ref=e557]:
+                          - link "Aswathy" [ref=e559] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10073
+                        - cell "S" [ref=e560]:
+                          - link "S" [ref=e562] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10073
+                        - cell "Infosys" [ref=e563]:
+                          - link "Infosys" [ref=e565] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10073
+                        - cell [ref=e566]
+                        - cell [ref=e568]
+                        - cell [ref=e570]
+                        - cell [ref=e572]
+                      - row:
+                        - cell
+                  - table [ref=e575]:
+                    - rowgroup [ref=e576]:
+                      - row "10074 Nadasha M TCS" [ref=e577]:
+                        - cell "10074" [ref=e578]:
+                          - link "10074" [ref=e580] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10074
+                        - cell "Nadasha" [ref=e581]:
+                          - link "Nadasha" [ref=e583] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10074
+                        - cell "M" [ref=e584]:
+                          - link "M" [ref=e586] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10074
+                        - cell "TCS" [ref=e587]:
+                          - link "TCS" [ref=e589] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10074
+                        - cell [ref=e590]
+                        - cell [ref=e592]
+                        - cell [ref=e594]
+                        - cell [ref=e596]
+                      - row:
+                        - cell
+                  - table [ref=e599]:
+                    - rowgroup [ref=e600]:
+                      - row "10075 Liya N CTS" [ref=e601]:
+                        - cell "10075" [ref=e602]:
+                          - link "10075" [ref=e604] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10075
+                        - cell "Liya" [ref=e605]:
+                          - link "Liya" [ref=e607] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10075
+                        - cell "N" [ref=e608]:
+                          - link "N" [ref=e610] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10075
+                        - cell "CTS" [ref=e611]:
+                          - link "CTS" [ref=e613] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10075
+                        - cell [ref=e614]
+                        - cell [ref=e616]
+                        - cell [ref=e618]
+                        - cell [ref=e620]
+                      - row:
+                        - cell
+                  - table [ref=e623]:
+                    - rowgroup [ref=e624]:
+                      - row "10077 Melvin Kozey bandwidth" [ref=e625]:
+                        - cell "10077" [ref=e626]:
+                          - link "10077" [ref=e628] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10077
+                        - cell "Melvin" [ref=e629]:
+                          - link "Melvin" [ref=e631] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10077
+                        - cell "Kozey" [ref=e632]:
+                          - link "Kozey" [ref=e634] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10077
+                        - cell "bandwidth" [ref=e635]:
+                          - link "bandwidth" [ref=e637] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10077
+                        - cell [ref=e638]
+                        - cell [ref=e640]
+                        - cell [ref=e642]
+                        - cell [ref=e644]
+                      - row:
+                        - cell
+                  - table [ref=e647]:
+                    - rowgroup [ref=e648]:
+                      - row "10078 Bhuvanesh M Qeagle" [ref=e649]:
+                        - cell "10078" [ref=e650]:
+                          - link "10078" [ref=e652] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10078
+                        - cell "Bhuvanesh" [ref=e653]:
+                          - link "Bhuvanesh" [ref=e655] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10078
+                        - cell "M" [ref=e656]:
+                          - link "M" [ref=e658] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10078
+                        - cell "Qeagle" [ref=e659]:
+                          - link "Qeagle" [ref=e661] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10078
+                        - cell [ref=e662]
+                        - cell [ref=e664]
+                        - cell [ref=e666]
+                        - cell [ref=e668]
+                      - row:
+                        - cell
+                  - table [ref=e671]:
+                    - rowgroup [ref=e672]:
+                      - row "10079 Harrish A Qualitest" [ref=e673]:
+                        - cell "10079" [ref=e674]:
+                          - link "10079" [ref=e676] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10079
+                        - cell "Harrish" [ref=e677]:
+                          - link "Harrish" [ref=e679] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10079
+                        - cell "A" [ref=e680]:
+                          - link "A" [ref=e682] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10079
+                        - cell "Qualitest" [ref=e683]:
+                          - link "Qualitest" [ref=e685] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10079
+                        - cell [ref=e686]
+                        - cell [ref=e688]
+                        - cell [ref=e690]
+                        - cell [ref=e692]
+                      - row:
+                        - cell
+                  - table [ref=e695]:
+                    - rowgroup [ref=e696]:
+                      - row "10080 Vineeth Ramu Little" [ref=e697]:
+                        - cell "10080" [ref=e698]:
+                          - link "10080" [ref=e700] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10080
+                        - cell "Vineeth" [ref=e701]:
+                          - link "Vineeth" [ref=e703] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10080
+                        - cell "Ramu" [ref=e704]:
+                          - link "Ramu" [ref=e706] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10080
+                        - cell "Little" [ref=e707]:
+                          - link "Little" [ref=e709] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10080
+                        - cell [ref=e710]
+                        - cell [ref=e712]
+                        - cell [ref=e714]
+                        - cell [ref=e716]
+                      - row:
+                        - cell
+                  - table [ref=e719]:
+                    - rowgroup [ref=e720]:
+                      - row "10081 Eloisa Runolfsson supply-chains" [ref=e721]:
+                        - cell "10081" [ref=e722]:
+                          - link "10081" [ref=e724] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10081
+                        - cell "Eloisa" [ref=e725]:
+                          - link "Eloisa" [ref=e727] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10081
+                        - cell "Runolfsson" [ref=e728]:
+                          - link "Runolfsson" [ref=e730] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10081
+                        - cell "supply-chains" [ref=e731]:
+                          - link "supply-chains" [ref=e733] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10081
+                        - cell [ref=e734]
+                        - cell [ref=e736]
+                        - cell [ref=e738]
+                        - cell [ref=e740]
+                      - row:
+                        - cell
+                  - table [ref=e743]:
+                    - rowgroup [ref=e744]:
+                      - row "10082 Mohammed Gani Cognizant" [ref=e745]:
+                        - cell "10082" [ref=e746]:
+                          - link "10082" [ref=e748] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10082
+                        - cell "Mohammed" [ref=e749]:
+                          - link "Mohammed" [ref=e751] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10082
+                        - cell "Gani" [ref=e752]:
+                          - link "Gani" [ref=e754] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10082
+                        - cell "Cognizant" [ref=e755]:
+                          - link "Cognizant" [ref=e757] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10082
+                        - cell [ref=e758]
+                        - cell [ref=e760]
+                        - cell [ref=e762]
+                        - cell [ref=e764]
+                      - row:
+                        - cell
+                  - table [ref=e767]:
+                    - rowgroup [ref=e768]:
+                      - row "10083 Mohammed Gani Cognizant" [ref=e769]:
+                        - cell "10083" [ref=e770]:
+                          - link "10083" [ref=e772] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10083
+                        - cell "Mohammed" [ref=e773]:
+                          - link "Mohammed" [ref=e775] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10083
+                        - cell "Gani" [ref=e776]:
+                          - link "Gani" [ref=e778] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10083
+                        - cell "Cognizant" [ref=e779]:
+                          - link "Cognizant" [ref=e781] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10083
+                        - cell [ref=e782]
+                        - cell [ref=e784]
+                        - cell [ref=e786]
+                        - cell [ref=e788]
+                      - row:
+                        - cell
+                  - table [ref=e791]:
+                    - rowgroup [ref=e792]:
+                      - row "10084 adsasd sdasd sdasd" [ref=e793]:
+                        - cell "10084" [ref=e794]:
+                          - link "10084" [ref=e796] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10084
+                        - cell "adsasd" [ref=e797]:
+                          - link "adsasd" [ref=e799] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10084
+                        - cell "sdasd" [ref=e800]:
+                          - link "sdasd" [ref=e802] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10084
+                        - cell "sdasd" [ref=e803]:
+                          - link "sdasd" [ref=e805] [cursor=pointer]:
+                            - /url: /crmsfa/control/viewLead?partyId=10084
+                        - cell [ref=e806]
+                        - cell [ref=e808]
+                        - cell [ref=e810]
+                        - cell [ref=e812]
+                      - row:
+                        - cell
+                - link:
+                  - /url: "#"
+            - generic [ref=e815]:
+              - table [ref=e816]:
+                - rowgroup [ref=e817]:
+                  - row "Page 1 of 54 20 records per page. Export To Excel" [ref=e818]:
+                    - cell [ref=e819]:
+                      - table [ref=e820]:
+                        - rowgroup [ref=e821]:
+                          - row [ref=e822]:
+                            - cell [ref=e823]
+                            - cell [ref=e825]:
+                              - emphasis [ref=e826]:
+                                - button [ref=e827]
+                            - cell [ref=e828]
+                    - cell [ref=e830]:
+                      - table [ref=e831]:
+                        - rowgroup [ref=e832]:
+                          - row [ref=e833]:
+                            - cell [ref=e834]
+                            - cell [ref=e836]:
+                              - emphasis [ref=e837]:
+                                - button [ref=e838]
+                            - cell [ref=e839]
+                    - cell [ref=e841]
+                    - cell "Page" [ref=e843]
+                    - cell "1" [ref=e844]:
+                      - textbox [ref=e845]: "1"
+                    - cell "of 54" [ref=e846]
+                    - cell [ref=e847]
+                    - cell [ref=e849]:
+                      - table [ref=e850] [cursor=pointer]:
+                        - rowgroup [ref=e851]:
+                          - row [ref=e852]:
+                            - cell [ref=e853]
+                            - cell [ref=e855]:
+                              - emphasis [ref=e856]:
+                                - button [ref=e857]
+                            - cell [ref=e858]
+                    - cell [ref=e860]:
+                      - table [ref=e861] [cursor=pointer]:
+                        - rowgroup [ref=e862]:
+                          - row [ref=e863]:
+                            - cell [ref=e864]
+                            - cell [ref=e866]:
+                              - emphasis [ref=e867]:
+                                - button [ref=e868]
+                            - cell [ref=e869]
+                    - cell [ref=e871]
+                    - cell [ref=e873]:
+                      - table [ref=e874] [cursor=pointer]:
+                        - rowgroup [ref=e875]:
+                          - row [ref=e876]:
+                            - cell [ref=e877]
+                            - cell [ref=e879]:
+                              - emphasis [ref=e880]:
+                                - button [ref=e881]
+                            - cell [ref=e882]
+                    - cell "20" [ref=e884]:
+                      - textbox [ref=e885]: "20"
+                    - cell "records per page." [ref=e886]
+                    - cell [ref=e887]
+                    - cell "Export To Excel" [ref=e889]:
+                      - table [ref=e890] [cursor=pointer]:
+                        - rowgroup [ref=e891]:
+                          - row "Export To Excel" [ref=e892]:
+                            - cell [ref=e893]
+                            - cell "Export To Excel" [ref=e895]:
+                              - emphasis [ref=e896]:
+                                - button "Export To Excel" [ref=e897]
+                            - cell [ref=e898]
+              - generic [ref=e900]: Displaying records 1 - 20 of 1079
+      - generic [ref=e905]:
+        - link "© 2026 Testleaf." [ref=e906] [cursor=pointer]:
+          - /url: https://testleaf.com
+        - text: All rights reserved.
+  - iframe
+  - iframe

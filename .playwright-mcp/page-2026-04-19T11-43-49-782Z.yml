@@ -1,0 +1,263 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - menubar [ref=e9]:
+      - textbox [ref=e10]
+      - table [ref=e11]:
+        - rowgroup [ref=e12]:
+          - row "CRM/SFA Docs Wiki eCommerce" [ref=e13]:
+            - menuitem "CRM/SFA" [ref=e14]
+            - menuitem "Docs Wiki" [ref=e15]:
+              - link "Docs Wiki" [ref=e16] [cursor=pointer]:
+                - /url: http://www.opentaps.org/docs/?externalLoginKey=EL660474981699
+            - menuitem "eCommerce" [ref=e17]:
+              - link "eCommerce" [ref=e18] [cursor=pointer]:
+                - /url: /ecommerce/control/main?externalLoginKey=EL660474981699
+    - link "opentaps CRM" [ref=e20] [cursor=pointer]:
+      - /url: /opentaps/
+      - img "opentaps CRM" [ref=e21]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - text: democsr2 |
+      - link "Profile" [ref=e24] [cursor=pointer]:
+        - /url: /crmsfa/control/myProfile;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+      - text: "|"
+      - link "Shortcuts" [ref=e25] [cursor=pointer]:
+        - /url: javascript:showKeyboardShortcutsHelp();
+      - text: "|"
+      - link "Logout" [ref=e26] [cursor=pointer]:
+        - /url: /crmsfa/control/logout;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+    - generic [ref=e27]:
+      - table [ref=e36]:
+        - rowgroup [ref=e37]:
+          - row "Search" [ref=e38]:
+            - cell [ref=e39]:
+              - textbox [ref=e43]
+            - cell "Search" [ref=e44]:
+              - table [ref=e48] [cursor=pointer]:
+                - rowgroup [ref=e49]:
+                  - row "Search" [ref=e50]:
+                    - cell [ref=e51]
+                    - cell "Search" [ref=e53]:
+                      - emphasis [ref=e54]:
+                        - button "Search" [ref=e55]
+                    - cell [ref=e56]
+      - link "Get help from an opentaps Partner" [ref=e58] [cursor=pointer]:
+        - /url: http://www.opentaps.org/contact
+        - img "Get help from an opentaps Partner" [ref=e59]
+  - list:
+    - listitem [ref=e61]:
+      - link "My Home" [ref=e67] [cursor=pointer]:
+        - /url: /crmsfa/control/myHomeMain
+    - listitem [ref=e68]:
+      - link "Leads" [ref=e74] [cursor=pointer]:
+        - /url: /crmsfa/control/leadsMain
+    - listitem [ref=e75]:
+      - link "Contacts" [ref=e81] [cursor=pointer]:
+        - /url: /crmsfa/control/contactsMain
+    - listitem [ref=e82]:
+      - link "Accounts" [ref=e88] [cursor=pointer]:
+        - /url: /crmsfa/control/accountsMain
+    - listitem [ref=e89]:
+      - link "Cases" [ref=e95] [cursor=pointer]:
+        - /url: /crmsfa/control/casesMain
+    - listitem [ref=e96]:
+      - link "Activities" [ref=e102] [cursor=pointer]:
+        - /url: /crmsfa/control/activitiesMain
+    - listitem [ref=e103]:
+      - link "Orders" [ref=e109] [cursor=pointer]:
+        - /url: /crmsfa/control/ordersMain
+    - listitem [ref=e110]:
+      - link "opentaps" [ref=e116] [cursor=pointer]:
+        - /url: /opentaps?externalLoginKey=EL87596797566;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+  - table [ref=e119]:
+    - rowgroup [ref=e120]:
+      - 'row "Last Viewed: John Doe (Test Company) Sankar Govindharaj (TestL… John Doe (TestCorp) Aravind Raman (Lloyds Tec… Celia R (e-markets) Aravind Raman (Lloyds Tec… Sasmita Sahoo (Testleaf)" [ref=e121]':
+        - 'cell "Last Viewed: John Doe (Test Company) Sankar Govindharaj (TestL… John Doe (TestCorp) Aravind Raman (Lloyds Tec… Celia R (e-markets) Aravind Raman (Lloyds Tec… Sasmita Sahoo (Testleaf)" [ref=e122]':
+          - list [ref=e123]:
+            - listitem [ref=e124]:
+              - generic [ref=e125]: "Last Viewed:"
+            - listitem [ref=e126]:
+              - link "John Doe (Test Company)" [ref=e127] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=11518
+            - listitem [ref=e128]:
+              - link "Sankar Govindharaj (TestL…" [ref=e129] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=11486
+            - listitem [ref=e130]:
+              - link "John Doe (TestCorp)" [ref=e131] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=11478
+            - listitem [ref=e132]:
+              - link "Aravind Raman (Lloyds Tec…" [ref=e133] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=10908
+            - listitem [ref=e134]:
+              - link "Celia R (e-markets)" [ref=e135] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=10100
+            - listitem [ref=e136]:
+              - link "Aravind Raman (Lloyds Tec…" [ref=e137] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=10908
+            - listitem [ref=e138]:
+              - link "Sasmita Sahoo (Testleaf)" [ref=e139] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;partyId=11200
+  - generic [ref=e141]:
+    - generic [ref=e142]:
+      - generic [ref=e143]:
+        - generic [ref=e148]: Shortcuts
+        - list [ref=e150]:
+          - listitem [ref=e151]:
+            - link "Create Lead" [ref=e152] [cursor=pointer]:
+              - /url: /crmsfa/control/createLeadForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e153]:
+            - link "Create Account" [ref=e154] [cursor=pointer]:
+              - /url: /crmsfa/control/createAccountForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e155]:
+            - link "Create Contact" [ref=e156] [cursor=pointer]:
+              - /url: /crmsfa/control/createContactForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e157]:
+            - link "Create Case" [ref=e158] [cursor=pointer]:
+              - /url: /crmsfa/control/createCaseForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e159]:
+            - link "Create Order" [ref=e160] [cursor=pointer]:
+              - /url: /crmsfa/control/createOrderMainScreen;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e161]:
+            - link "Write Email" [ref=e162] [cursor=pointer]:
+              - /url: /crmsfa/control/writeEmail;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1
+          - listitem [ref=e163]:
+            - link "Log Call" [ref=e164] [cursor=pointer]:
+              - /url: /crmsfa/control/logTaskForm&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;workEffortPurposeTypeId=WEPT_TASK_PHONE_CALL
+          - listitem [ref=e165]:
+            - link "New Task" [ref=e166] [cursor=pointer]:
+              - /url: /crmsfa/control/createTaskForm&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;workEffortTypeId=TASK
+          - listitem [ref=e167]:
+            - link "New Event" [ref=e168] [cursor=pointer]:
+              - /url: /crmsfa/control/createEventForm&;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1#63;workEffortTypeId=EVENT
+      - generic [ref=e175] [cursor=pointer]: Create Account
+      - generic [ref=e183] [cursor=pointer]: Create Contact
+      - generic [ref=e191] [cursor=pointer]: Create Case
+      - generic [ref=e199] [cursor=pointer]: Create Lead
+    - generic [ref=e201]:
+      - generic [ref=e207]: My Home
+      - generic [ref=e212]:
+        - generic [ref=e213]:
+          - generic [ref=e217]:
+            - generic [ref=e218] [cursor=pointer]: My Calendar
+            - generic [ref=e219]:
+              - link "Day" [ref=e220] [cursor=pointer]:
+                - /url: myHome?calendarView=day
+              - link "Week" [ref=e221] [cursor=pointer]:
+                - /url: myHome?calendarView=week
+              - link "Month" [ref=e222] [cursor=pointer]:
+                - /url: myHome?calendarView=month
+          - generic [ref=e224]:
+            - table [ref=e225]:
+              - rowgroup [ref=e226]:
+                - row "Sunday April 19, 2026 Previous | Today | Next" [ref=e227]:
+                  - cell "Sunday April 19, 2026" [ref=e228]
+                  - cell "Previous | Today | Next" [ref=e229]:
+                    - link "Previous" [ref=e230] [cursor=pointer]:
+                      - /url: /crmsfa/control/myHome;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?calendarView=day&start=1776450600000
+                    - text: "|"
+                    - link "Today" [ref=e231] [cursor=pointer]:
+                      - /url: /crmsfa/control/myHome;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?calendarView=day&start=1776537000000
+                    - text: "|"
+                    - link "Next" [ref=e232] [cursor=pointer]:
+                      - /url: /crmsfa/control/myHome;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?calendarView=day&start=1776623400000
+            - table [ref=e233]:
+              - rowgroup [ref=e234]:
+                - row "8:00 AM" [ref=e235]:
+                  - cell "8:00 AM" [ref=e236]:
+                    - text: 8:00 AM
+                    - link [ref=e237] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2008:00:00
+                      - img [ref=e238]
+                  - cell [ref=e239]
+                - row "9:00 AM" [ref=e240]:
+                  - cell "9:00 AM" [ref=e241]:
+                    - text: 9:00 AM
+                    - link [ref=e242] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2009:00:00
+                      - img [ref=e243]
+                  - cell [ref=e244]
+                - row "10:00 AM" [ref=e245]:
+                  - cell "10:00 AM" [ref=e246]:
+                    - text: 10:00 AM
+                    - link [ref=e247] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2010:00:00
+                      - img [ref=e248]
+                  - cell [ref=e249]
+                - row "11:00 AM" [ref=e250]:
+                  - cell "11:00 AM" [ref=e251]:
+                    - text: 11:00 AM
+                    - link [ref=e252] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2011:00:00
+                      - img [ref=e253]
+                  - cell [ref=e254]
+                - row "12:00 PM" [ref=e255]:
+                  - cell "12:00 PM" [ref=e256]:
+                    - text: 12:00 PM
+                    - link [ref=e257] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2012:00:00
+                      - img [ref=e258]
+                  - cell [ref=e259]
+                - row "1:00 PM" [ref=e260]:
+                  - cell "1:00 PM" [ref=e261]:
+                    - text: 1:00 PM
+                    - link [ref=e262] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2013:00:00
+                      - img [ref=e263]
+                  - cell [ref=e264]
+                - row "2:00 PM" [ref=e265]:
+                  - cell "2:00 PM" [ref=e266]:
+                    - text: 2:00 PM
+                    - link [ref=e267] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2014:00:00
+                      - img [ref=e268]
+                  - cell [ref=e269]
+                - row "3:00 PM" [ref=e270]:
+                  - cell "3:00 PM" [ref=e271]:
+                    - text: 3:00 PM
+                    - link [ref=e272] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2015:00:00
+                      - img [ref=e273]
+                  - cell [ref=e274]
+                - row "4:00 PM" [ref=e275]:
+                  - cell "4:00 PM" [ref=e276]:
+                    - text: 4:00 PM
+                    - link [ref=e277] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2016:00:00
+                      - img [ref=e278]
+                  - cell [ref=e279]
+                - row "5:00 PM" [ref=e280]:
+                  - cell "5:00 PM" [ref=e281]:
+                    - text: 5:00 PM
+                    - link [ref=e282] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2017:00:00
+                      - img [ref=e283]
+                  - cell [ref=e284]
+                - row "6:00 PM" [ref=e285]:
+                  - cell "6:00 PM" [ref=e286]:
+                    - text: 6:00 PM
+                    - link [ref=e287] [cursor=pointer]:
+                      - /url: /crmsfa/control/createEventForm;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?estimatedStartDate=4/19/26%2018:00:00
+                      - img [ref=e288]
+                  - cell [ref=e289]
+        - generic:
+          - generic:
+            - img
+        - generic [ref=e290]:
+          - generic [ref=e294]:
+            - generic [ref=e295] [cursor=pointer]: Pending Inbound Emails
+            - link "Owned by Me Only" [ref=e297] [cursor=pointer]:
+              - /url: /crmsfa/control/myHome;jsessionid=7ECF3BA9FB1AFE9A1CB471E075B36AFB.jvm1?viewPrefTypeId=EMAILS_MINE_OWNED
+          - generic:
+            - generic:
+              - img
+        - generic [ref=e299]:
+          - generic [ref=e304] [cursor=pointer]: Pending Outbound Emails
+          - generic:
+            - generic:
+              - img
+      - generic [ref=e308]:
+        - link "© 2026 Testleaf." [ref=e309] [cursor=pointer]:
+          - /url: https://testleaf.com
+        - text: All rights reserved.
+  - iframe
+  - iframe

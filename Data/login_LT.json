@@ -1,0 +1,155 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "8567B62F5EDEC1916797B65E5C23AA49.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/opentaps",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "4239D8C0E66140840178247B22C00DCE.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/crmsfa",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OFBiz.Visitor",
+      "value": "2426297",
+      "domain": "leaftaps.com",
+      "path": "/",
+      "expires": 1806833747.143032,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "a4b81fed36024d2082c4c384b3bd55bd.20260404.20270404",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1806833744.729733,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1yhc41c%5E2%5Eg4x%5E0%5E2285",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1806833745,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.877930729.1775297745",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1775384145,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_gtag_UA_241053063_1",
+      "value": "1",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1775297805,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SM",
+      "value": "T",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "2FAD937F91A56B103F9B844E95A5652F",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1808993745.410208,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "1B9F30EC3E3B61503D1427DD3F566038",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1808993746.546871,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1775902546.547087,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "1B9F30EC3E3B61503D1427DD3F566038",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1808993746.547216,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_BFM17W6LPR",
+      "value": "GS2.1.s1775297744$o1$g1$t1775297745$j59$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1809857745.761521,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_XC5DRQT2CH",
+      "value": "GS2.1.s1775297744$o1$g1$t1775297745$j59$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1809857745.781268,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.1256349419.1775297745",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1809857745.831484,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
